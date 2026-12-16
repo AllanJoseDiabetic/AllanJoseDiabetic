@@ -126,6 +126,6 @@ Atualmente estou aprofundando meus conhecimentos em **JavaScript, TypeScript, Re
 
 <br><br>
 
-<i>“For me giving up is way harder than trying.” — Ye</i>
+<i>“I hate wasted potential, that shit crushes your spirit.” — Tyler, The Creator | IGOR (2019)</i>
 
 </div>
